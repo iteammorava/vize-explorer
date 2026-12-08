@@ -1062,6 +1062,110 @@ const data={
           "Potenciální partner"
         ]
       }
+    ],
+    [
+      "Taskey",
+      "https://www.taskeyapp.com/",
+      "Komplexní řízení úklidových firem",
+      {
+        "country": "Německo",
+        "role": "Poskytovatel softwarové platformy",
+        "product": "Taskey",
+        "description": "Docházka, směny a dokumentace úklidu.",
+        "source": "https://www.taskeyapp.com/en/partnerschaften",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "op": [
+          "Potenciální partner"
+        ],
+        "software": {
+          "partner": "Veřejný program",
+          "recurring": "Po dobu předplatného; sazba individuální",
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno"
+        }
+      }
+    ],
+    [
+      "Mopware",
+      "https://www.mopware.com/",
+      "Komplexní řízení úklidových firem",
+      {
+        "country": "Nezjištěno",
+        "role": "Poskytovatel softwarové platformy",
+        "product": "Mopware",
+        "description": "Software pro řízení úklidových firem; veřejný partnerský program.",
+        "source": "https://www.mopware.com/",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "op": [
+          "Potenciální partner"
+        ],
+        "software": {
+          "partner": "Veřejný program",
+          "recurring": "20 % bez časového omezení dle poskytovatele",
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno"
+        }
+      }
+    ],
+    [
+      "CleaningMetrics",
+      "https://cleaningmetrics.com/",
+      "Komplexní řízení úklidových firem",
+      {
+        "country": "Nezjištěno",
+        "role": "Poskytovatel softwarové platformy",
+        "product": "CleaningMetrics",
+        "description": "Software pro úklidové firmy; partnerská úroveň po 10 prvních platbách za 90 dní.",
+        "source": "https://cleaningmetrics.com/affiliates",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "op": [
+          "Potenciální partner"
+        ],
+        "software": {
+          "partner": "Veřejný program",
+          "recurring": "20 % prvních 12 měsíců; Partner 30 % po dobu předplatného pro následné zákazníky",
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno"
+        }
+      }
+    ],
+    [
+      "Automaid",
+      "https://automaidsoftware.com/",
+      "Komplexní řízení úklidových firem",
+      {
+        "country": "Nezjištěno",
+        "role": "Poskytovatel softwarové platformy",
+        "product": "Automaid",
+        "description": "Software pro úklidové firmy a online rezervace.",
+        "source": "https://automaidsoftware.com/affiliate/",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "op": [
+          "Potenciální partner"
+        ],
+        "software": {
+          "partner": "Veřejný program",
+          "recurring": "20 % prvních 12 měsíců",
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno"
+        }
+      }
     ]
   ],
   "25": [
