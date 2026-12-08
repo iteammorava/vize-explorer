@@ -487,6 +487,28 @@ const data={
           "Potenciální partner"
         ]
       }
+    ],
+    [
+      "DND Electronics – NaOClean",
+      "https://www.naoclean.kr/",
+      "Elektrolyzovaná voda",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Jižní Korea",
+        "role": "Vývojář / vlastník technologie",
+        "product": "DES-S50",
+        "description": "Mobilní generátor neutrální elektrolyzované vody, nominálně 20 l/min, 1,4 kW, 220 V/60 Hz, aktivní chlor cca 100 ppm. Patent na prevenci usazenin na elektrodách dle výrobce; EU použitelnost neověřena.",
+        "source": "https://naoclean.com/review/patents",
+        "productUrl": "https://www.naoclean.kr/products/device/detail-view?category_code=11&code=17&tpf=product2%2Fview",
+        "secondary": [
+          12,
+          18
+        ]
+      }
     ]
   ],
   "12": [
@@ -1602,6 +1624,26 @@ const data={
         "product": "MicroJet / Snow CO₂ Jet Cleaner",
         "description": "Čištění částicemi CO₂ pro přesnou výrobu. Využití v budovách neověřeno; nutné posoudit ventilaci a bezpečnost.",
         "source": "https://imt-c.co.kr/eng/sub5_2.php",
+        "tags": [
+          "TRANSFER"
+        ]
+      }
+    ],
+    [
+      "KMTECH",
+      "http://km-tech.co.kr/",
+      "Čištění suchým ledem",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Jižní Korea",
+        "role": "Výrobce / vývojář",
+        "product": "Automatizované čištění suchým ledem",
+        "description": "Vlastní firemní profil v korejském státním programu potvrzuje vývoj automatizovaného čištění a dodávky průmyslu. Vlastní web nedostupný při kontrole; přenos do úklidu budov neověřen.",
+        "source": "https://k-global.kr/ict/ictcorpView.do?corp_id=CP_202107074303",
         "tags": [
           "TRANSFER"
         ]
