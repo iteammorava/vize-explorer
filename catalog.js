@@ -179,6 +179,29 @@ const data={
         ],
         "source": "https://azuma-kogyo.co.jp/english/business/"
       }
+    ],
+    [
+      "AION",
+      "https://www.aion-kk.co.jp/en/",
+      "Porézní čisticí materiály",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Japonsko",
+        "role": "Vývojář materiálů",
+        "product": "AION BE-Fine",
+        "description": "PVA houba pro přesné čištění a stírání, vysoká porozita a mechanická pevnost dle výrobce. Profesionální úklid budov k prověření.",
+        "source": "https://www.aion-kk.co.jp/en/products/shizai/pva-sponge_befine/",
+        "tags": [
+          "TRANSFER"
+        ],
+        "secondary": [
+          27
+        ]
+      }
     ]
   ],
   "4": [
@@ -868,6 +891,78 @@ const data={
           }
         ]
       }
+    ],
+    [
+      "Mendato",
+      "https://www.mendato.com/",
+      "Komplexní řízení úklidových firem",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Německo",
+        "role": "Vývojář",
+        "product": "Mendato",
+        "description": "Cloudové řízení zakázek, pracovníků, fakturace a controllingu; hosting Německo dle výrobce.",
+        "source": "https://www.mendato.com/preise",
+        "software": {
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno",
+          "partner": "Nezjištěno",
+          "recurring": "Nezjištěno",
+          "api": "Pro Plus",
+          "licensing": "Měsíční"
+        },
+        "prices": [
+          {
+            "amount": 99,
+            "currency": "EUR/měsíc",
+            "tax": "Bez DPH",
+            "market": "Německo",
+            "configuration": "Mini do 15",
+            "date": "2026-12-08",
+            "source": "https://www.mendato.com/preise"
+          },
+          {
+            "amount": 199,
+            "currency": "EUR/měsíc",
+            "tax": "Bez DPH",
+            "market": "Německo",
+            "configuration": "Starter 16–30",
+            "date": "2026-12-08",
+            "source": "https://www.mendato.com/preise"
+          },
+          {
+            "amount": 299,
+            "currency": "EUR/měsíc",
+            "tax": "Bez DPH",
+            "market": "Německo",
+            "configuration": "Pro 31–50",
+            "date": "2026-12-08",
+            "source": "https://www.mendato.com/preise"
+          },
+          {
+            "amount": 499,
+            "currency": "EUR/měsíc",
+            "tax": "Bez DPH",
+            "market": "Německo",
+            "configuration": "Pro Plus 51–100",
+            "date": "2026-12-08",
+            "source": "https://www.mendato.com/preise"
+          },
+          {
+            "amount": 714,
+            "currency": "EUR/měsíc",
+            "tax": "Bez DPH",
+            "market": "Německo",
+            "configuration": "Enterprise od, nad 100",
+            "date": "2026-12-08",
+            "source": "https://www.mendato.com/preise"
+          }
+        ]
+      }
     ]
   ],
   "25": [
@@ -896,6 +991,46 @@ const data={
           "Vlastní vývoj"
         ],
         "source": "https://trinc.co.jp/english/company/about/"
+      }
+    ],
+    [
+      "KIST + ESCHERICH",
+      "https://www.kist-escherich.com/",
+      "Ionizace a bezkontaktní čištění",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Německo",
+        "role": "Vývojář technologie",
+        "product": "STATIK-AIR / ELEPHANT",
+        "description": "Ionizace, stlačený vzduch a volitelné odsávání pro průmyslové povrchy. Přenos do úklidu budov neověřen.",
+        "source": "https://www.kist-escherich.com/en/technologies/cleaning/statik-air",
+        "tags": [
+          "TRANSFER"
+        ]
+      }
+    ],
+    [
+      "IMT",
+      "https://imt-c.co.kr/",
+      "Čištění CO₂",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Jižní Korea",
+        "role": "Vývojář technologie",
+        "product": "MicroJet / Snow CO₂ Jet Cleaner",
+        "description": "Čištění částicemi CO₂ pro přesnou výrobu. Využití v budovách neověřeno; nutné posoudit ventilaci a bezpečnost.",
+        "source": "https://imt-c.co.kr/eng/sub5_2.php",
+        "tags": [
+          "TRANSFER"
+        ]
       }
     ]
   ],
