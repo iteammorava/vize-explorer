@@ -2208,6 +2208,103 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
       }
+    ],
+    [
+      "Tai Hing Nylon",
+      "https://www.taihingnylon.com/",
+      "Funkční a abrazivní vlákna",
+      {
+        "country": "Čína",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.taihingnylon.com/about-us/company-profile.html",
+        "product": "Grindfil ALO / DM; PBT",
+        "description": "Hongkong sídlo, závod Guangdong. Nylon s oxidem hlinitým nebo diamantovým abrazivem; PBT pro mokré čištění. Bez ověření vhodnosti abraziv pro podlahy.",
+        "productUrl": "https://www.taihingnylon.com/blog/4637.html",
+        "secondary": [
+          3,
+          14
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Hong Bao",
+      "https://www.hong-bao.com.tw/",
+      "Zakázkové průmyslové kartáče",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.hong-bao.com.tw/about/hongbaobrush",
+        "product": "OEM kartáče",
+        "description": "Vlastní osazovací stroje, nylonové, antistatické a čisticí kartáče, zakázkové rozměry a materiály.",
+        "secondary": [
+          3,
+          14
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Rye Chuan Enterprise",
+      "https://www.goodbrush.com.tw/",
+      "Funkční průmyslové kartáče",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.goodbrush.com.tw/company.htm",
+        "product": "Zakázkové válcové a diskové kartáče",
+        "description": "Vodivé, antistatické, nylonové, keramické, diamantové a SiC kartáče; výroba podle výkresu.",
+        "secondary": [
+          3,
+          14
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Yi-Fa Hardwares",
+      "https://www.yihfa-brush.com/",
+      "Průmyslové čisticí kartáče",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.yihfa-brush.com/en/index.php/explore",
+        "product": "Ploché, válcové a trubkové kartáče",
+        "description": "Vlastní výroba kartáčů z nylonu, abrazivního nylonu, kovových a přírodních vláken.",
+        "secondary": [
+          3,
+          14
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ]
 };
