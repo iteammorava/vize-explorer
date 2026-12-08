@@ -159,6 +159,26 @@ const data={
       "Hillbrush",
       "https://www.hillbrush.com/",
       "Hygienické kartáče"
+    ],
+    [
+      "AZUMA Industrial",
+      "https://azuma-kogyo.co.jp/english/",
+      "Ruční úklidové pomůcky",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Japonsko",
+        "role": "Výrobce a vývojář",
+        "product": "Úklidové pomůcky a Cleaning Academy",
+        "description": "Vlastní vývoj a výroba kartáčů, mopů a stěrek; akademie profesionálního školení. Primárně domácnosti, B2B využití prověřit.",
+        "secondary": [
+          22
+        ],
+        "source": "https://azuma-kogyo.co.jp/english/business/"
+      }
     ]
   ],
   "4": [
@@ -540,6 +560,42 @@ const data={
         ],
         "source": "https://nexaro.com/pages/distributors"
       }
+    ],
+    [
+      "Allybot",
+      "https://www.allybot.cn/",
+      "Autonomní úklidové roboty",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Čína",
+        "role": "Vývojář robotiky",
+        "product": "Komerční úklidové roboty",
+        "description": "Vlastní navigace, hardware a software; rozšiřování globální servisní sítě.",
+        "source": "https://www.allybot.cn/about-us.html",
+        "exhibition": "Interclean Amsterdam 2026"
+      }
+    ],
+    [
+      "KEENON Robotics",
+      "https://www.keenon.com/en/",
+      "Autonomní úklidové roboty",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Čína",
+        "role": "Vývojář robotiky",
+        "product": "KLEENBOT C20/C30/C40/C55",
+        "description": "C55 kombinuje zametání, mytí a odsávání; deklarovaný výkon 2376 m²/h. Humanoidní úklidové scénáře ve vývoji.",
+        "source": "https://www.keenon.com/en/news/double-the-strength-built-for-medium-and-large-spaces-keenon-robotics-unveils-cleaning-robot-c55",
+        "exhibition": "ISSA North America 2026"
+      }
     ]
   ],
   "20": [
@@ -765,6 +821,81 @@ const data={
         "op": [
           "Potenciální partner"
         ]
+      }
+    ],
+    [
+      "Cleaniro",
+      "https://www.cleaniro.com/en",
+      "Komplexní řízení úklidových firem",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "role": "Softwarová platforma",
+        "product": "Cleaniro",
+        "description": "Plánování, docházka, checklisty, reporty. Mobilní aplikace NL, FR, EN, DE dle ceníku.",
+        "source": "https://www.cleaniro.com/en",
+        "software": {
+          "cs": "Neuvedeno",
+          "sk": "Neuvedeno",
+          "partner": "Nezjištěno",
+          "recurring": "Nezjištěno",
+          "licensing": "Měsíční nebo roční"
+        },
+        "op": [
+          "Potenciální partner"
+        ],
+        "prices": [
+          {
+            "amount": 149,
+            "currency": "EUR/měsíc",
+            "tax": "DPH nezjištěna",
+            "market": "Veřejný ceník",
+            "configuration": "Start od, 15 pracovníků",
+            "date": "2026-12-08",
+            "source": "https://www.cleaniro.com/en"
+          },
+          {
+            "amount": 349,
+            "currency": "EUR/měsíc",
+            "tax": "DPH nezjištěna",
+            "market": "Veřejný ceník",
+            "configuration": "Pro od, 40 pracovníků",
+            "date": "2026-12-08",
+            "source": "https://www.cleaniro.com/en"
+          }
+        ]
+      }
+    ]
+  ],
+  "25": [
+    [
+      "TRINC",
+      "https://www.trinc.co.jp/english/",
+      "Ionizace a bezkontaktní odstraňování prachu",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Japonsko",
+        "role": "Výrobce a vývojář",
+        "product": "Non-contact spot cleaner",
+        "productUrl": "https://www.trinc.co.jp/english/products/detail/145",
+        "description": "Neutralizace elektrostatického náboje a odstranění částic v přesné výrobě. Přenos do běžného úklidu je hypotéza.",
+        "secondary": [
+          9
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "op": [
+          "Vlastní vývoj"
+        ],
+        "source": "https://trinc.co.jp/english/company/about/"
       }
     ]
   ],
