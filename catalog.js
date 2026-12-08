@@ -97,6 +97,22 @@ const data={
       "Biemmedue",
       "https://www.biemmedue.com/",
       "Profesionální vysavače"
+    ],
+    [
+      "Guangdong ABM",
+      "https://en.fsabm.com/",
+      "Zametací stroje",
+      {
+        "country": "Čína",
+        "role": "Výrobce",
+        "description": "Vlastní vývoj a výroba zametacích strojů a IoT systémů; vhodnost konkrétních modelů pro interiéry prověřit.",
+        "source": "https://en.fsabm.com/",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ],
   "2": [
@@ -200,6 +216,26 @@ const data={
         ],
         "secondary": [
           27
+        ]
+      }
+    ],
+    [
+      "Yamazaki Corporation",
+      "https://www.yamazaki-sangyo.co.jp/english/",
+      "Profesionální úklidové pomůcky",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce",
+        "description": "Výrobce pomůcek Condor, Protec a HG; HG odolné vůči vysokoteplotní sterilizaci a chemické dezinfekci dle výrobce.",
+        "source": "https://www.yamazaki-sangyo.co.jp/division/business/cleaning-supplies/",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "secondary": [
+          1,
+          9
         ]
       }
     ]
@@ -446,6 +482,25 @@ const data={
         ],
         "op": [
           "Potenciální partner"
+        ]
+      }
+    ],
+    [
+      "Teramoto",
+      "https://www.teramoto.co.jp/en/",
+      "Třídění odpadu a vybavení budov",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce",
+        "description": "Vlastní továrny, odpadové nádoby, rohože a úklidové pomůcky.",
+        "source": "https://www.teramoto.co.jp/en/information/",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "secondary": [
+          3
         ]
       }
     ]
@@ -1165,6 +1220,110 @@ const data={
           "cs": "Nezjištěno",
           "sk": "Nezjištěno"
         }
+      }
+    ],
+    [
+      "PlanD",
+      "https://pland.app/",
+      "Komplexní řízení úklidových firem",
+      {
+        "country": "Německo",
+        "role": "Vývojář softwaru",
+        "description": "Plánování, docházka, mzdy, fakturace a AI asistentka Paula; německé mzdové vazby DATEV.",
+        "source": "https://pland.app/branchen-gebaeudereinigung",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "software": {
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno",
+          "partner": "Nezjištěno",
+          "recurring": "Nezjištěno"
+        },
+        "op": [
+          "Potenciální partner"
+        ]
+      }
+    ],
+    [
+      "Profacilo",
+      "https://profacilo.de/",
+      "Komplexní řízení úklidových firem",
+      {
+        "country": "Německo",
+        "role": "Vývojář softwaru",
+        "description": "Kalkulace, plánování, fakturace, individuální programování a školení; hosting v Německu.",
+        "source": "https://profacilo.de/",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "software": {
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno",
+          "partner": "Nezjištěno",
+          "recurring": "Nezjištěno"
+        },
+        "op": [
+          "Potenciální partner"
+        ],
+        "prices": [
+          {
+            "amount": 349,
+            "currency": "EUR/měsíc",
+            "tax": "Bez DPH",
+            "market": "Německo",
+            "configuration": "Admin",
+            "date": "2026-12-08",
+            "source": "https://profacilo.de/"
+          },
+          {
+            "amount": 398,
+            "currency": "EUR/měsíc",
+            "tax": "Bez DPH",
+            "market": "Německo",
+            "configuration": "Admin + docházka 10 pracovníků",
+            "date": "2026-12-08",
+            "source": "https://profacilo.de/"
+          },
+          {
+            "amount": 420,
+            "currency": "EUR/měsíc",
+            "tax": "Bez DPH",
+            "market": "Německo",
+            "configuration": "Admin + docházka + QM",
+            "date": "2026-12-08",
+            "source": "https://profacilo.de/"
+          }
+        ]
+      }
+    ],
+    [
+      "Blink",
+      "https://www.blink.de/",
+      "Komplexní řízení úklidových firem",
+      {
+        "country": "Německo",
+        "role": "Vývojář softwaru",
+        "description": "Docházka, směny, chat s automatickým překladem, formuláře a reklamace.",
+        "source": "https://www.blink.de/software-gebaeudereinigung/",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "software": {
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno",
+          "partner": "Nezjištěno",
+          "recurring": "Nezjištěno"
+        },
+        "op": [
+          "Potenciální partner"
+        ]
       }
     ]
   ],
