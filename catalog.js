@@ -830,6 +830,72 @@ const data={
           "TRANSFER"
         ]
       }
+    ],
+    [
+      "Mbran Filtra",
+      "https://www.mbranfiltra.com/en/",
+      "Membránová mikrofiltrace",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.mbranfiltra.com/about.php",
+        "description": "Dutá vlákna MF; vlastní výrobní linka, OEM a zakázkový vývoj. Recyklace vody v mycích strojích je hypotéza.",
+        "secondary": [
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "EPAM – Ever Pure Applied Materials",
+      "https://www.epam.com.tw/en",
+      "Membrány a filtrační vložky",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.epam.com.tw/en/a1/About-us.html",
+        "description": "Vlastní výroba membrán a montáž filtračních vložek, zakázkové průmyslové řešení.",
+        "secondary": [
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Membrane Science",
+      "https://membsci.com.tw/about.php",
+      "RO, UF a EDI systémy",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://membsci.com.tw/about.php",
+        "description": "Výrobce a integrátor systémů úpravy vody, regenerace iontoměničů a čištění RO membrán; původ jednotlivých komponentů neověřen.",
+        "secondary": [
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ],
   "19": [
@@ -1761,6 +1827,29 @@ const data={
           1,
           3
         ]
+      }
+    ],
+    [
+      "Chourong Machinery",
+      "https://www.cr-pump.com/en/about",
+      "Pneumatická membránová čerpadla",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.cr-pump.com/en/about",
+        "description": "Výroba AODD čerpadel; potenciál pro centrální dávkování a přečerpávání.",
+        "secondary": [
+          17,
+          18
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
       }
     ]
   ]
