@@ -238,6 +238,26 @@ const data={
           9
         ]
       }
+    ],
+    [
+      "Seiwa",
+      "https://seiwa-seiketsu.co.jp/",
+      "Ruční pomůcky",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://seiwa-seiketsu.co.jp/company.html",
+        "description": "Vývoj a výroba pomůcek, také dovoz. Vlastní rychlovýměnný mop; zájem o Evropu dle J-GoodTech.",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "op": [
+          "Potenciální partner"
+        ],
+        "productUrl": "https://seiwa-seiketsu.co.jp/product.html"
+      }
     ]
   ],
   "4": [
@@ -336,6 +356,28 @@ const data={
       "Hagleitner",
       "https://www.hagleitner.com/",
       "Hygienické systémy"
+    ],
+    [
+      "Yokohama Oils & Fats – LINDA",
+      "https://www.yof-linda.co.jp/",
+      "Specializovaná chemie",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.yof-linda.co.jp/company/profile/index.html",
+        "description": "Vlastní výzkum a továrny; chemie pro budovy, klimatizace a kuchyně.",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "secondary": [
+          13,
+          14,
+          22
+        ],
+        "productUrl": "https://www.yof-linda.co.jp/business/business_building/index.html"
+      }
     ]
   ],
   "11": [
@@ -460,6 +502,47 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Miyaki / Miyaki Sangyo",
+      "https://miyaki.com/",
+      "Ochrana a čištění kamene",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://miyaki.com/?mode=f3",
+        "description": "Miyaki je prodejní společnost, Miyaki Sangyo výrobní společnost skupiny. Speciální chemie pro kámen, dřevo a kov.",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "secondary": [
+          10
+        ],
+        "product": "Ishiclean",
+        "productUrl": "https://miyaki.com/?pid=123201586",
+        "prices": [
+          {
+            "amount": 19400,
+            "currency": "JPY",
+            "tax": "Bez DPH",
+            "market": "Japonsko",
+            "configuration": "4 l",
+            "date": "2026-12-08",
+            "source": "https://miyaki.com/?pid=123201586"
+          },
+          {
+            "amount": 73900,
+            "currency": "JPY",
+            "tax": "Bez DPH",
+            "market": "Japonsko",
+            "configuration": "18 l",
+            "date": "2026-12-08",
+            "source": "https://miyaki.com/?pid=123201586"
+          }
+        ]
       }
     ]
   ],
