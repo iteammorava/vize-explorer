@@ -776,6 +776,30 @@ const data={
       "Lucart Professional",
       "https://www.lucartprofessional.com/",
       "Papírová hygiena"
+    ],
+    [
+      "Nitto",
+      "https://www.nitto.com/jp/en/products/hygiene/nonwovens_001/",
+      "Funkční netkané textilie",
+      {
+        "country": "Japonsko",
+        "role": "Vlastní vývoj / značka",
+        "source": "https://www.nitto.com/jp/en/products/hygiene/nonwovens_001/",
+        "product": "SAC nonwovens",
+        "description": "Vlastní vícevrstvá technologie netkaných textilií s řízenou absorpcí, pevností a abrazivitou.",
+        "secondary": [
+          3,
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ],
   "17": [
@@ -1135,6 +1159,30 @@ const data={
         ],
         "tags": [
           "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Kikkoman Biochemifa",
+      "https://biochemifa.kikkoman.com/e/products/list/?c=001001001",
+      "ATP kontrola hygieny",
+      {
+        "country": "Japonsko",
+        "role": "Vlastní vývoj / značka",
+        "source": "https://biochemifa.kikkoman.com/e/kit/product/atp-test/lucipac-a3-surface/",
+        "product": "Lumitester Smart / LuciPac A3",
+        "description": "Měření ATP+ADP+AMP; AOAC PTM 051901. Nejde o počet živých bakterií.",
+        "secondary": [
+          9,
+          22
+        ],
+        "tags": [
+          "STANDARD"
         ],
         "cz": "Neprověřeno",
         "sk": "Neprověřeno",
@@ -2047,6 +2095,30 @@ const data={
         "role": "Výrobce / vlastní vývoj",
         "source": "https://www.microdiaphragmpump.com/about-topsflo/company",
         "description": "Vlastní výroba mikročerpadel, zakázkový vývoj.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "XEBEC Technology",
+      "https://www.xebec-tech.com/en/company/",
+      "Keramická abrazivní vlákna",
+      {
+        "country": "Japonsko",
+        "role": "Vlastní vývoj / značka",
+        "source": "https://www.xebec-tech.com/en/products_category/brush/",
+        "product": "XEBEC Brush",
+        "description": "Vlastní vývoj a výroba keramických abrazivních kartáčů pro obrábění kovů. Přenos do úklidu neověřen, riziko poškození povrchů.",
+        "secondary": [
+          14,
+          25
+        ],
         "tags": [
           "TRANSFER"
         ],
