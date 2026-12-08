@@ -311,6 +311,29 @@ const data={
       "https://www.oxypharm.net/"
     ]
   ],
+  "13": [
+    [
+      "Pressovac",
+      "https://pressovac.com/",
+      "Čištění vzduchotechniky",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Finsko",
+        "role": "Výrobce",
+        "product": "E-25L / PDW-25",
+        "description": "Rotační kartáčování a mytí vzduchotechniky; E-25L pro potrubí 200–800 mm, dosah 25 m.",
+        "secondary": [
+          8
+        ],
+        "source": "https://pressovac.com/air-duct-cleaning-catalog/",
+        "exhibition": "Interclean Amsterdam 2026"
+      }
+    ]
+  ],
   "14": [
     [
       "Bona",
@@ -497,6 +520,26 @@ const data={
           "Potenciální partner"
         ]
       }
+    ],
+    [
+      "Nexaro",
+      "https://nexaro.com/",
+      "Autonomní vysavače",
+      {
+        "cz": "Potvrzené zastoupení",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Německo",
+        "role": "Vývojář",
+        "product": "Robotické vysavače a HUB",
+        "description": "Oficiální seznam uvádí X-Care Robotics Praha; SR neprověřeno. ČR nepoptávat.",
+        "op": [
+          "Konkurence"
+        ],
+        "source": "https://nexaro.com/pages/distributors"
+      }
     ]
   ],
   "20": [
@@ -637,6 +680,88 @@ const data={
         "product": "CleanPilot",
         "description": "Plánování úklidu podle potřeby, kalkulace a reporting.",
         "source": "https://www.cleanpilot.com/",
+        "op": [
+          "Potenciální partner"
+        ]
+      }
+    ],
+    [
+      "MerciYanis",
+      "https://www.merciyanis.com/",
+      "IoT a řízení úklidu podle potřeby",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Francie",
+        "role": "Vývojář platformy",
+        "product": "MerciYanis",
+        "description": "Evidence intervencí, plánování, senzory návštěvnosti a pohybu úklidového vozíku.",
+        "secondary": [
+          20
+        ],
+        "source": "https://www.merciyanis.com/pointage-automatique",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "INNOVATION"
+        ],
+        "op": [
+          "Potenciální partner"
+        ]
+      }
+    ],
+    [
+      "CleanGuru",
+      "https://www.cleanguru.com/",
+      "Kalkulace zakázek a řízení úklidu",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "role": "Vývojář softwaru",
+        "product": "CleanGuru",
+        "description": "Kalkulace nabídek, plánování, docházka, fakturace a inspekce.",
+        "source": "https://www.cleanguru.com/plans-pricing/",
+        "software": {
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno",
+          "partner": "Nezjištěno",
+          "recurring": "Nezjištěno",
+          "licensing": "Měsíční předplatné"
+        },
+        "prices": [
+          {
+            "amount": 79,
+            "currency": "USD/měsíc",
+            "tax": "DPH nezjištěna",
+            "market": "Veřejný ceník",
+            "configuration": "Starter – 5 pracovníků",
+            "date": "2026-12-08",
+            "source": "https://www.cleanguru.com/plans-pricing/"
+          },
+          {
+            "amount": 129,
+            "currency": "USD/měsíc",
+            "tax": "DPH nezjištěna",
+            "market": "Veřejný ceník",
+            "configuration": "Guru – 10 pracovníků",
+            "date": "2026-12-08",
+            "source": "https://www.cleanguru.com/plans-pricing/"
+          },
+          {
+            "amount": 159,
+            "currency": "USD/měsíc",
+            "tax": "DPH nezjištěna",
+            "market": "Veřejný ceník",
+            "configuration": "Guru Plus – 15 pracovníků",
+            "date": "2026-12-08",
+            "source": "https://www.cleanguru.com/plans-pricing/"
+          }
+        ],
         "op": [
           "Potenciální partner"
         ]
