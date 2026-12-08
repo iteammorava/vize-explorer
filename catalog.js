@@ -1851,6 +1851,139 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
       }
+    ],
+    [
+      "DYI SHENG",
+      "https://www.tdspump.com/",
+      "Pneumatická membránová čerpadla",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.tdspump.com/about-dyi-sheng",
+        "description": "AODD čerpadla pro chemikálie a odpadní vodu; vlastní výroba.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "KOGE Micro Tech",
+      "https://www.koge.com/",
+      "Elektrická mikročerpadla",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.koge.com/about.php",
+        "description": "DC membránová, BLDC odstředivá a piezoelektrická čerpadla, ventily; OEM/ODM, výroba v Číně.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Power Circling",
+      "https://www.powercircling.com/",
+      "BLDC motory a dmychadla",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.powercircling.com/about",
+        "description": "Vlastní vývoj BLDC motorů, vakuových motorů, dmychadel a čerpadel.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Hennkwell",
+      "https://www.hennkwell.com.tw/",
+      "Převodové motory",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.hennkwell.com.tw/en/product/index.html",
+        "description": "Miniaturní DC a BLDC převodové motory.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "RISUN Expanse",
+      "https://en.risun.com.tw/",
+      "BLDC motory",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://en.risun.com.tw/",
+        "description": "Vývoj mikromotorů BLDC a OEM/ODM.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Kamoer",
+      "https://www.kamoerpumps.com/",
+      "Dávkovací čerpadla",
+      {
+        "country": "Čína",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.kamoerpumps.com/",
+        "description": "Peristaltická a membránová čerpadla, vlastní výroba v Šanghaji.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "TOPSFLO",
+      "https://www.topsflo.com/",
+      "Elektrická mikročerpadla",
+      {
+        "country": "Čína",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.microdiaphragmpump.com/about-topsflo/company",
+        "description": "Vlastní výroba mikročerpadel, zakázkový vývoj.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ]
 };
