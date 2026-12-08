@@ -651,6 +651,26 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
       }
+    ],
+    [
+      "Penguin Wax",
+      "https://www.penguinwax.co.jp/",
+      "Podlahové vosky a povlaky",
+      {
+        "role": "Výrobce / vlastní vývoj",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Japonsko",
+        "product": "Profesionální vosky a čisticí chemie",
+        "description": "Výroba vosků, čističů a odstraňovačů povlaků; stroje také dováží. Vlastní firemní náborový profil potvrzuje výrobu.",
+        "source": "https://en-gage.net/penguinwax_saiyo/",
+        "secondary": [
+          10
+        ]
+      }
     ]
   ],
   "15": [
@@ -786,6 +806,30 @@ const data={
       "Mimbly",
       "https://www.mimbly.se/",
       "Recyklace vody"
+    ],
+    [
+      "J.TECH Water",
+      "http://www.jtechkorea.co.kr",
+      "Elektrolýza a plazmová úprava vody",
+      {
+        "role": "Výrobce / vlastní vývoj",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Jižní Korea",
+        "product": "Green Smart",
+        "description": "Výroba chlornanu sodného cirkulací elektrolytu, omezení usazenin dle výrobce. Vývoj plazmové úpravy vody. Přenos do úklidu neověřen.",
+        "source": "https://www.kwwa.or.kr/contents/EcompanyView.do?idx=400487",
+        "secondary": [
+          11,
+          25
+        ],
+        "tags": [
+          "TRANSFER"
+        ]
+      }
     ]
   ],
   "19": [
@@ -1697,6 +1741,27 @@ const data={
       "Annovi Reverberi",
       "https://www.annovireverberi.it/",
       "Čerpadla a vysokotlaká technika"
+    ],
+    [
+      "Guangdong Baiyun Cleaning Group",
+      "http://www.byclean.net/",
+      "Kartáče a unašeče padů",
+      {
+        "role": "Výrobce / vlastní vývoj",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Čína",
+        "product": "Floor brushes / roller brushes / tufted pad drives",
+        "description": "Vlastní vývoj a výroba strojů, pomůcek a kartáčů dle firemního profilu CIBRUSH 2018. Aktuálnost programu a OEM podmínky ověřit.",
+        "source": "https://hjtexpo-storage.www.comocloud.net/cibrush_com/2023/01/14/20230114205125100212cb.pdf#page=2",
+        "secondary": [
+          1,
+          3
+        ]
+      }
     ]
   ]
 };
