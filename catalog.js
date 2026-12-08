@@ -1070,6 +1070,78 @@ const data={
       "Taqt",
       "https://www.taqt.com/",
       "Senzory a evidence úklidu"
+    ],
+    [
+      "Solteam Opto – Sbravo",
+      "https://www.solteamopto.com.tw/",
+      "Optické senzory vody",
+      {
+        "country": "Tchaj-wan",
+        "role": "Vlastní vývoj / značka",
+        "source": "https://www.solteamopto.com.tw/product_solution.php?language=en",
+        "product": "ITM-2201 / 5V OEM senzory",
+        "description": "Zákal, vodivost, teplota; vlastní vývoj a výroba na Tchaj-wanu.",
+        "secondary": [
+          18,
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "HORIBA",
+      "https://www.horiba.com/",
+      "Optické senzory vody",
+      {
+        "country": "Japonsko",
+        "role": "Vlastní vývoj / značka",
+        "source": "https://www.horiba.com/usa/water-liquid/products/detail/action/show/Product/turbidity-sensor-6221/",
+        "product": "TURB200",
+        "description": "Nefelometrické měření zákalu 0–100 NTU, odlučovač bublin, Modbus.",
+        "secondary": [
+          18,
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "SHINYEI Technology",
+      "https://www.shinyei.co.jp/stc/eng/",
+      "Optické senzory prachu",
+      {
+        "country": "Japonsko",
+        "role": "Vlastní vývoj / značka",
+        "source": "https://www.shinyei.co.jp/stc/eng/products/optical/index.html",
+        "product": "AES-CKM / AES-FP",
+        "description": "Optické měření částic ve vzduchu a monitoring čistých prostor.",
+        "secondary": [
+          13,
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ],
   "21": [
