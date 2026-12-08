@@ -619,6 +619,43 @@ const data={
         "source": "https://www.keenon.com/en/news/double-the-strength-built-for-medium-and-large-spaces-keenon-robotics-unveils-cleaning-robot-c55",
         "exhibition": "ISSA North America 2026"
       }
+    ],
+    [
+      "AotingBots",
+      "https://www.aotingbot.com/",
+      "Autonomní úklidové roboty",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Čína",
+        "role": "Vývojář robotiky",
+        "product": "Komerční úklidové roboty",
+        "description": "Vlastní vývoj bezvodého čištění, navigace a AI. Certifikace CE deklarována výrobcem, dokumentace neověřena.",
+        "source": "https://www.aotingbot.com/about_us",
+        "tags": [
+          "INNOVATION"
+        ]
+      }
+    ],
+    [
+      "Wimsha Robot",
+      "https://www.wimsharobot.com/en/",
+      "Autonomní úklidové roboty",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Čína",
+        "role": "Výrobce a vývojář",
+        "product": "T3 Plus / T2 / T5 / H1",
+        "description": "Vlastní vývoj a výrobní základna Suzhou; mytí, zametání, vysávání a mopování. Specializace na podzemní garáže a komplexní vnitřní prostory.",
+        "source": "https://www.wimsharobot.com/en/about-us"
+      }
     ]
   ],
   "20": [
@@ -961,6 +998,68 @@ const data={
             "date": "2026-12-08",
             "source": "https://www.mendato.com/preise"
           }
+        ]
+      }
+    ],
+    [
+      "fortytools",
+      "https://www.fortytools.com/",
+      "Komplexní řízení úklidových firem",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Německo",
+        "role": "Softwarová značka skupiny zvoove",
+        "product": "fortytools",
+        "description": "Veřejný affiliate program: 20 EUR za kvalifikovaný test, 200 EUR za zákazníka; ADCELL uvádí rozporné údaje, závazné podmínky a CZ/SK ověřit.",
+        "source": "https://www.fortytools.com/partnerprogramm",
+        "software": {
+          "partner": "Potvrzen veřejný affiliate program",
+          "recurring": "Nepotvrzeno",
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno"
+        },
+        "op": [
+          "Potenciální partner"
+        ]
+      }
+    ],
+    [
+      "CleanCalc",
+      "https://www.cleancalc.de/",
+      "Kalkulace zakázek",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "role": "Poskytovatel vlastní softwarové platformy",
+        "product": "CleanCalc",
+        "description": "Veřejný partnerský program: 30 % čistých plateb prvních 12 měsíců, výplata od 25 EUR. Územní dostupnost CZ/SK neověřena.",
+        "source": "https://www.cleancalc.de/partner.html",
+        "software": {
+          "partner": "Potvrzen",
+          "recurring": "30 % prvních 12 měsíců",
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno"
+        },
+        "prices": [
+          {
+            "amount": 39.95,
+            "currency": "EUR/měsíc",
+            "tax": "Bez DPH",
+            "market": "Německojazyčný ceník",
+            "configuration": "Pro, příklad na partnerské stránce",
+            "date": "2026-12-08",
+            "source": "https://www.cleancalc.de/partner.html"
+          }
+        ],
+        "op": [
+          "Potenciální partner"
         ]
       }
     ]
