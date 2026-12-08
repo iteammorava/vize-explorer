@@ -438,6 +438,29 @@ const data={
       "Superabrasive",
       "https://www.superabrasive.com/",
       "Diamantové nástroje a pady"
+    ],
+    [
+      "Rinrei",
+      "https://www.rinrei.co.jp/",
+      "Funkční povlaky a ochrana povrchů",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce a vývojář",
+        "product": "FAST GRIP / Carpet Pile Coating / EBC",
+        "description": "Vlastní výzkum a výroba vosků, povlaků, čisticí chemie a techniky. Protiskluzové povlaky, údržba kobercových vláken bez praní, povlaky madel eskalátorů.",
+        "secondary": [
+          10,
+          2,
+          1
+        ],
+        "productUrl": "https://www.rinrei.co.jp/prouse/",
+        "source": "https://www.rinrei.co.jp/company/data.html",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ],
   "15": [
