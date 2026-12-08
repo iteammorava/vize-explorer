@@ -1190,6 +1190,86 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
       }
+    ],
+    [
+      "JEDEX",
+      "https://jedex.com/en/",
+      "Optická kontrola povrchů",
+      {
+        "country": "Jižní Korea",
+        "role": "Vlastní vývoj / značka",
+        "product": "S505 + DD Films",
+        "description": "Patentované odběrové fólie a počítání částic z povrchů; průmyslová čistota, přenos do úklidu neověřen.",
+        "source": "https://jedex.com/en/",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "MetroCanS",
+      "https://metrocans.com.tw/home/",
+      "Optická kontrola povrchů",
+      {
+        "country": "Tchaj-wan",
+        "role": "Vlastní vývoj / značka",
+        "product": "Optická kontrola povrchů",
+        "description": "Vlastní vývoj měření kontaminace povrchů a částic pro polovodiče.",
+        "source": "https://metrocans.com.tw/home/",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Hong-Ming Technology",
+      "https://www.en.hmtech.com.tw/page.php?menu_id=8",
+      "Optická kontrola povrchů",
+      {
+        "country": "Tchaj-wan",
+        "role": "Vlastní vývoj / značka",
+        "product": "Hyperspektrální optické měření",
+        "description": "Výrobce zakázkových optických systémů, reflektance a hyperspektrální zobrazování.",
+        "source": "https://www.en.hmtech.com.tw/page.php?menu_id=8",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
+    ],
+    [
+      "XIENS",
+      "https://www.xiens.com/",
+      "Optická kontrola povrchů",
+      {
+        "country": "Čína",
+        "role": "Vlastní vývoj / značka",
+        "product": "Technická čistota ISO 16232",
+        "description": "Vlastní vývoj a výroba mikroskopických kontrolních systémů; také distribuce Olympus.",
+        "source": "https://www.xiens.com/",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ],
   "21": [
