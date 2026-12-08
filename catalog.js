@@ -258,12 +258,54 @@ const data={
         ],
         "productUrl": "https://seiwa-seiketsu.co.jp/product.html"
       }
+    ],
+    [
+      "Aisen",
+      "https://www.aisen.co.jp/",
+      "Funkční kartáče a mikrovlákna",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Torepika / Fluorine Guard",
+        "description": "Vlastní vývoj profesionálních pomůcek, patentovaná polyesterová vlákna 0,045 mm a fluoropolymerová ochranná úprava dle výrobce.",
+        "secondary": [
+          14,
+          27
+        ],
+        "source": "https://www.aisen.co.jp/professional/",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ],
   "4": [
     [
       "Unger",
       "https://www.ungerglobal.com/"
+    ],
+    [
+      "Nalbie",
+      "https://nalbie.co.jp/",
+      "Profesionální škrabky",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Škrabky a OEM čepele",
+        "description": "Výroba profesionálních škrabek, zakázkových čepelí a OEM dílů.",
+        "secondary": [
+          3,
+          27
+        ],
+        "source": "https://nalbie.co.jp/company-profile/",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ],
   "6": [
@@ -317,6 +359,27 @@ const data={
         "tags": [
           "INNOVATION"
         ]
+      }
+    ],
+    [
+      "AMTEC (medical)",
+      "https://www.amtecnet.co.jp/",
+      "Specializovaná hygiena zdravotnictví",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Čisticí prostředky pro zdravotnická zařízení",
+        "description": "Vývoj a výroba chemie pro dialyzační zařízení a nástroje; čištění RO membrán. Přenos do běžného úklidu neověřen.",
+        "secondary": [
+          10,
+          18
+        ],
+        "source": "https://www.amtecnet.co.jp/company/profile/",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
       }
     ]
   ],
@@ -544,6 +607,28 @@ const data={
           }
         ]
       }
+    ],
+    [
+      "Yushiro Chemical",
+      "https://www.yushiro.co.jp/",
+      "Funkční povlaky a materiály",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Wizard / Gentamin / Floor Polish",
+        "description": "Vlastní výroba podlahových vosků a chemie, samoopravné materiály a fotokatalyzátor; použití v úklidových pomůckách zatím hypotéza.",
+        "secondary": [
+          10,
+          26,
+          27
+        ],
+        "source": "https://www.yushiro.co.jp/products",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
+      }
     ]
   ],
   "15": [
@@ -608,6 +693,27 @@ const data={
         "secondary": [
           3
         ]
+      }
+    ],
+    [
+      "Mizushima Manufacturing",
+      "https://www.mizushima21.co.jp/",
+      "Rohože a odpadové nádoby",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Vybavení budov",
+        "description": "Výroba vstupních rohoží, odpadových nádob a úklidových pomůcek.",
+        "secondary": [
+          3,
+          14
+        ],
+        "source": "https://www.mizushima21.co.jp/office/corpguide/office.htm",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08"
       }
     ]
   ],
