@@ -196,6 +196,31 @@ const data={
       "Čištění vzduchotechniky a kuchyňských odtahů"
     ]
   ],
+  "9": [
+    [
+      "BOOTSCLEANER",
+      "https://bootscleaner.com/en/",
+      "Hygiena pracovní obuvi",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Nizozemsko",
+        "role": "Výrobce a vývojář",
+        "product": "Business Solution",
+        "description": "Hygienické čištění vnitřku pracovní obuvi, volitelně vnější části; vlastní vývoj a výroba s dílčím outsourcingem.",
+        "secondary": [
+          8
+        ],
+        "source": "https://bootscleaner.com/en/",
+        "tags": [
+          "INNOVATION"
+        ]
+      }
+    ]
+  ],
   "10": [
     [
       "Spartan Chemical",
@@ -254,6 +279,30 @@ const data={
       "Tecnovap",
       "https://www.tecnovap.it/en/",
       "Parní čištění"
+    ],
+    [
+      "Sanzonate",
+      "https://www.sanzonate.com/",
+      "Ozonová voda",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "USA",
+        "role": "Výrobce dle vlastního vyjádření",
+        "product": "Aquaflow / Aquakart / Aquaload",
+        "description": "Výroba ozonové vody na místě; nástěnné, mobilní a prádelenské systémy. Evropská pobočka v Irsku a distribuční dohoda Ao3tek.",
+        "secondary": [
+          18
+        ],
+        "source": "https://www.sanzonate.com/about-us/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "op": [
+          "Potenciální partner"
+        ]
+      }
     ]
   ],
   "12": [
@@ -306,6 +355,33 @@ const data={
       "Toter",
       "https://www.toter.com/",
       "Odpadové nádoby"
+    ],
+    [
+      "NANDO / ReLearn",
+      "https://nandoai.com/",
+      "Inteligentní monitoring odpadu",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "role": "Vývojář platformy",
+        "product": "NANDO",
+        "description": "Počítačové vidění, IoT a AI pro monitoring odpadu, reporting a optimalizaci svozu; veřejně nabízí partnerství a API.",
+        "secondary": [
+          20,
+          21
+        ],
+        "source": "https://www.re-learn.eu/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "INNOVATION"
+        ],
+        "op": [
+          "Potenciální partner"
+        ]
+      }
     ]
   ],
   "16": [
@@ -395,6 +471,32 @@ const data={
       "Rosiwit",
       "https://www.rosiwit.com/",
       "Úklidové roboty"
+    ],
+    [
+      "Primech AI",
+      "https://primech.ai/",
+      "Sanitární roboty",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "Singapur",
+        "role": "Výrobce a vývojář",
+        "product": "HYTRON",
+        "description": "Robotické rameno pro toalety, pisoáry, umyvadla a zrcadla. Evropský partner TCOrobotics; územní práva CZ/SK neověřena.",
+        "secondary": [
+          6
+        ],
+        "source": "https://primechholdings.com/companies/primech-ai/",
+        "tags": [
+          "INNOVATION"
+        ],
+        "op": [
+          "Potenciální partner"
+        ]
+      }
     ]
   ],
   "20": [
@@ -434,6 +536,111 @@ const data={
       "TEAM Software",
       "https://www.teamsoftware.com/",
       "Řízení pracovníků a zakázek"
+    ],
+    [
+      "Clean Smarts",
+      "https://www.cleansmarts.com/",
+      "Komplexní řízení úklidových firem",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "country": "USA",
+        "role": "Vývojář",
+        "product": "Clean Smarts",
+        "description": "Docházka, inspekce, plánování a zásoby; mobilní aplikace přes 30 jazyků, CZ/SK neověřeno. API v Expert.",
+        "source": "https://www.cleansmarts.com/company",
+        "software": {
+          "cs": "Nezjištěno",
+          "sk": "Nezjištěno",
+          "api": "Expert",
+          "partner": "Nezjištěno",
+          "recurring": "Nezjištěno"
+        },
+        "prices": [
+          {
+            "amount": 125,
+            "currency": "USD/měsíc",
+            "tax": "DPH nezjištěna",
+            "market": "Veřejný ceník USA",
+            "configuration": "Foundation, 10 uživatelů",
+            "date": "2026-12-08",
+            "source": "https://www.cleansmarts.com/pricing/"
+          },
+          {
+            "amount": 200,
+            "currency": "USD/měsíc",
+            "tax": "DPH nezjištěna",
+            "market": "Veřejný ceník USA",
+            "configuration": "Expert, 10 uživatelů",
+            "date": "2026-12-08",
+            "source": "https://www.cleansmarts.com/pricing/"
+          }
+        ],
+        "op": [
+          "Potenciální partner"
+        ]
+      }
+    ],
+    [
+      "Swept",
+      "https://sweptworks.com/",
+      "Komplexní řízení úklidových firem",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "role": "Vývojář",
+        "product": "Swept",
+        "description": "Plánování, docházka, kontrola kvality; licence podle objektů, neomezený počet uživatelů.",
+        "source": "https://sweptworks.com/about",
+        "prices": [
+          {
+            "amount": 150,
+            "currency": "USD/měsíc",
+            "tax": "DPH nezjištěna",
+            "market": "Veřejný ceník",
+            "configuration": "Optimize od",
+            "date": "2026-12-08",
+            "source": "https://sweptworks.com/"
+          },
+          {
+            "amount": 225,
+            "currency": "USD/měsíc",
+            "tax": "DPH nezjištěna",
+            "market": "Veřejný ceník",
+            "configuration": "Scale od",
+            "date": "2026-12-08",
+            "source": "https://sweptworks.com/"
+          }
+        ],
+        "op": [
+          "Potenciální partner"
+        ]
+      }
+    ],
+    [
+      "Datec",
+      "https://www.cleanpilot.com/",
+      "Komplexní řízení úklidových firem",
+      {
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-08",
+        "role": "Vývojář",
+        "product": "CleanPilot",
+        "description": "Plánování úklidu podle potřeby, kalkulace a reporting.",
+        "source": "https://www.cleanpilot.com/",
+        "op": [
+          "Potenciální partner"
+        ]
+      }
     ]
   ],
   "26": [
