@@ -113,6 +113,27 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
       }
+    ],
+    [
+      "Truvox International",
+      "https://www.truvox.com/",
+      "Válcové mycí stroje",
+      {
+        "country": "Spojené království",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Multiwash PRO Steam",
+        "description": "Kombinace protiběžných kartáčů a páry; technický list výrobce.",
+        "source": "https://www.truvox.com/wp-content/uploads/2024/05/UK-MWPRO-STEAM-REV.00-0324.pdf",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-09"
+      }
     ]
   ],
   "2": [
@@ -441,6 +462,69 @@ const data={
         ],
         "productUrl": "https://www.yof-linda.co.jp/business/business_building/index.html"
       }
+    ],
+    [
+      "Cleenol",
+      "https://www.cleenol.com/",
+      "Profesionální chemie",
+      {
+        "country": "Spojené království",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Zakázková chemie a private label",
+        "description": "Vlastní formulace, smluvní výroba a školení.",
+        "source": "https://www.intercleanshow.com/products-and-services/cleenol-group-ltd-feat-iduna",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-09"
+      }
+    ],
+    [
+      "Tenzi",
+      "https://tenzi.eu/",
+      "Profesionální chemie",
+      {
+        "country": "Polsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Čisticí prostředky a private label",
+        "description": "Výrobce chemie pro gastronomii, průmysl a budovy.",
+        "source": "https://www.intercleanshow.com/products-and-services/tenzi-sp-z-o-o",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-09"
+      }
+    ],
+    [
+      "2Pure Products",
+      "https://2pureproducts.net/",
+      "Odstraňování zápachu",
+      {
+        "country": "Spojené království",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "OdorBac Tec4",
+        "description": "Výrobce víceúčelového čističe a neutralizátoru zápachu; účinnost dle výrobce.",
+        "source": "https://www.intercleanshow.com/products-and-services/2pure-products",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-09"
+      }
     ]
   ],
   "11": [
@@ -508,6 +592,48 @@ const data={
           12,
           18
         ]
+      }
+    ],
+    [
+      "Steam Italy",
+      "https://www.steamitaly.it/",
+      "Parní čištění",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Profesionální parní čističe",
+        "description": "OEM vývoj parních čističů, průběžné doplňování vody a odsávání.",
+        "source": "https://www.intercleanshow.com/products-and-services/steam-italy-s-r-l",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-09"
+      }
+    ],
+    [
+      "TPA Impex",
+      "https://tpaimpex.com/en/",
+      "Parní čištění",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Blue Evolution XL+ / S+",
+        "description": "Výrobce parních čističů s odsáváním; XL+ deklarováno 10 bar a 184 °C.",
+        "source": "https://www.intercleanshow.com/products-and-services/tpa-impex-spa",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-09"
       }
     ]
   ],
@@ -799,6 +925,48 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
+      }
+    ],
+    [
+      "ACS Cleaning Products Group",
+      "https://acs-cp.com/resource-center/",
+      "Podlahové pady",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Diamond Edge, Duala",
+        "description": "Výrobce padů a čisticích pomůcek; katalog 2026.",
+        "source": "https://www.intercleanshow.com/products-and-services/acs-industries-inc",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-09"
+      }
+    ],
+    [
+      "BOS Cleaning & Finishing Products",
+      "https://boscleaningfinishing.com/downloads/",
+      "Podlahové pady",
+      {
+        "country": "Nizozemsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Melaminové, diamantové a mikrovláknové pady",
+        "description": "Vlastní výroba dle profilu vystavovatele; katalog a technické listy.",
+        "source": "https://www.intercleanshow.com/products-and-services/bos-cleaning-finishing-products",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-09"
       }
     ]
   ],
@@ -2304,6 +2472,48 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Alfredo Llimona",
+      "https://www.alfredollimona.com/brushes-manufacturer/",
+      "Kartáče pro stroje",
+      {
+        "country": "Španělsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Kartáče a unašeče pro mycí a zametací stroje",
+        "description": "Vlastní výroba technických kartáčů; zakázkové provedení.",
+        "source": "https://www.intercleanshow.com/products-and-services/alfredo-llimona-s-a",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-09"
+      }
+    ],
+    [
+      "Crotti Group",
+      "https://crotti-group.com/",
+      "Kartáče pro stroje",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Diskové a válcové kartáče, unašeče",
+        "description": "Výrobní program pro podlahové stroje a eskalátory.",
+        "source": "https://www.intercleanshow.com/products-and-services/c-c-a-g-crotti-s-r-l",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-09"
       }
     ]
   ]
