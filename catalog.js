@@ -134,6 +134,47 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-09"
       }
+    ],
+    [
+      "Numatic",
+      "https://numatic.com/",
+      "Kompaktní mycí stroje",
+      {
+        "country": "Velká Británie",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://numatic.com/",
+        "product": "220NX",
+        "description": "Kompaktní akumulátorový mycí stroj, vlastní výroba ve Velké Británii. Výrobce uvádí české dodavatele Köder a Technoclean: https://numatic.com/uk/supplier-locator/. ČR nepoptávat.",
+        "cz": "Potvrzeno",
+        "sk": "Neprověřeno",
+        "tags": [
+          "STANDARD"
+        ],
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-12"
+      }
+    ],
+    [
+      "DU-PUY",
+      "https://www.dupuyvacuums.com/en",
+      "Průmyslové vysavače",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.dupuyvacuums.com/en/about-us",
+        "product": "W 2 / WD 3000",
+        "description": "Zakázková výroba vysavačů na kapaliny a pevné látky, centrální odsávání.",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "tags": [
+          "STANDARD"
+        ],
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-12",
+        "exhibition": "Interclean Amsterdam 2026"
+      }
     ]
   ],
   "2": [
@@ -345,6 +386,27 @@ const data={
     [
       "Achton",
       "https://www.achton.com/"
+    ],
+    [
+      "JVD",
+      "https://www.jvd.fr/en/",
+      "Hygienická zařízení",
+      {
+        "country": "Francie",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.jvd.fr/en/",
+        "product": "Reborn / Novven",
+        "description": "Vlastní vývoj a montáž části sortimentu ve Francii, sušiče rukou, skříně pro hygienu OOPP.",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "tags": [
+          "STANDARD"
+        ],
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-12",
+        "exhibition": "Interclean Amsterdam 2026"
+      }
     ]
   ],
   "8": [
@@ -524,6 +586,27 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-09"
+      }
+    ],
+    [
+      "InnuScience",
+      "https://www.innuscience.com/",
+      "Biotechnologické čištění",
+      {
+        "country": "Nezjištěno",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.innuscience.com/",
+        "product": "PodOra / R.S.G.",
+        "description": "Vlastní vývoj biotechnologických formulací, předem dávkované rozpustné kapsle a koncentráty.",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "tags": [
+          "STANDARD"
+        ],
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-12",
+        "exhibition": "Interclean Amsterdam 2026"
       }
     ]
   ],
@@ -968,6 +1051,27 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-09"
       }
+    ],
+    [
+      "Jöst",
+      "https://www.joest-abrasives.com/",
+      "Čisticí pady a abraziva",
+      {
+        "country": "Německo",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.joest-abrasives.com/en/products/",
+        "product": "Clean Line",
+        "description": "Vlastní vývoj a výroba čisticích padů a abraziv, také mycí stroje.",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "tags": [
+          "STANDARD"
+        ],
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-12",
+        "exhibition": "Interclean Amsterdam 2026"
+      }
     ]
   ],
   "17": [
@@ -1246,6 +1350,27 @@ const data={
         "product": "T3 Plus / T2 / T5 / H1",
         "description": "Vlastní vývoj a výrobní základna Suzhou; mytí, zametání, vysávání a mopování. Specializace na podzemní garáže a komplexní vnitřní prostory.",
         "source": "https://www.wimsharobot.com/en/about-us"
+      }
+    ],
+    [
+      "KEMARO",
+      "https://www.kemaro.ch/",
+      "Autonomní suché čištění",
+      {
+        "country": "Švýcarsko",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.kemaro.ch/product/k900",
+        "product": "K900 Gen II",
+        "description": "Průmyslový zametací robot, deklarovaný výkon až 1000 m²/h, automatické čištění filtru.",
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "tags": [
+          "STANDARD"
+        ],
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-12",
+        "exhibition": "Interclean Amsterdam 2026"
       }
     ]
   ],
