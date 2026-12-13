@@ -175,6 +175,48 @@ const data={
         "verified": "2026-12-12",
         "exhibition": "Interclean Amsterdam 2026"
       }
+    ],
+    [
+      "Duplex International",
+      "https://www.duplexinternational.com/",
+      "Podlahy a eskalátory",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.intercleanshow.com/products-and-services/duplex-international",
+        "product": "Podlahové a eskalátorové čističe",
+        "description": "Výrobce strojů pro různé povrchy, koberce a eskalátory.",
+        "exhibition": "Interclean 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-13"
+      }
+    ],
+    [
+      "Stolzenberg",
+      "https://www.stolzenberg.de/com/",
+      "Zametací stroje",
+      {
+        "country": "Německo",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.stolzenberg.de/com/the-company",
+        "product": "Tandem roller system",
+        "description": "Vlastní vývoj tandemového kartáčového systému a výroba zametacích strojů.",
+        "exhibition": "Interclean 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-13"
+      }
     ]
   ],
   "2": [
@@ -407,6 +449,27 @@ const data={
         "verified": "2026-12-12",
         "exhibition": "Interclean Amsterdam 2026"
       }
+    ],
+    [
+      "Kutol Products",
+      "https://www.kutol.com/",
+      "Hygiena rukou",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.kutol.com/about-us/",
+        "product": "Health Guard / Kutol Pro",
+        "description": "Vlastní výroba mýdel a hygienických přípravků, zakázková výroba.",
+        "exhibition": "ISSA North America 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-13"
+      }
     ]
   ],
   "8": [
@@ -608,6 +671,27 @@ const data={
         "verified": "2026-12-12",
         "exhibition": "Interclean Amsterdam 2026"
       }
+    ],
+    [
+      "Theochem Laboratories",
+      "https://theochem.com/",
+      "Private label chemie",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://theochem.com/about/",
+        "product": "Kapalné a práškové čisticí prostředky",
+        "description": "Vlastní laboratoř, výroba a zakázkové formulace.",
+        "exhibition": "ISSA North America 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-13"
+      }
     ]
   ],
   "11": [
@@ -717,6 +801,27 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-09"
+      }
+    ],
+    [
+      "STI Steam Industry",
+      "https://www.stindustry.eu/en/",
+      "Parní čištění",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.stindustry.eu/en/sti-steam-industry-at-interclean-amsterdam-2026/",
+        "product": "Profesionální parní generátory",
+        "description": "Vlastní návrh a výroba parních zařízení v Itálii.",
+        "exhibition": "Interclean 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-13"
       }
     ]
   ],
@@ -879,6 +984,27 @@ const data={
         "secondary": [
           10
         ]
+      }
+    ],
+    [
+      "Aztec Products",
+      "https://aztecproducts.com/",
+      "Renovace podlah",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://aztecproducts.com/",
+        "product": "Sidewinder / Lowrider",
+        "description": "Výrobce strojů pro renovaci a leštění podlah, včetně propanových modelů; vhodnost pro interiéry v EU nutno posoudit.",
+        "exhibition": "ISSA North America 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-13"
       }
     ]
   ],
@@ -1071,6 +1197,27 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-12",
         "exhibition": "Interclean Amsterdam 2026"
+      }
+    ],
+    [
+      "Americo Manufacturing",
+      "https://americomfg.com/",
+      "Podlahové pady",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://americomfg.com/about-us/",
+        "product": "Pady z recyklovaných PET vláken",
+        "description": "Výroba padů z recyklovaných vláken a přírodních materiálů.",
+        "exhibition": "ISSA North America 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-13"
       }
     ]
   ],
