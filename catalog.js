@@ -2461,6 +2461,46 @@ const data={
           "TRANSFER"
         ]
       }
+    ],
+    [
+      "Jesagi Hankook",
+      "http://www.jesagi.com",
+      "Plazmové čištění",
+      {
+        "country": "Jižní Korea",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://expo.semi.org/korea2027/Public/eBooth.aspx?BoothID=696546&FromPage=Exhibitors.aspx&IndexInList=407&ListByBooth=true&Nav=False&ParentBoothID=",
+        "product": "JSPES / JSPCS",
+        "description": "Vlastní vývoj plazmových systémů pro průmyslové čištění a úpravu povrchů; profil SEMICON Korea 2027. Vlastní web přímo neověřen; použití v budovách neověřeno.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "AETP",
+      "http://www.aetp.co.kr",
+      "Plazmová úprava povrchů",
+      {
+        "country": "Jižní Korea",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.smartsensorkorea.or.kr/eng/search/exhibitors_view.php?num=3802",
+        "product": "Atmosférická / vzdálená plazma",
+        "description": "Firemní profil vystavovatele: atmosférická, vzdálená a vakuová plazma pro povrchové úpravy. Vlastní web přímo neověřen; úklid budov neověřen.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
     ]
   ],
   "26": [
@@ -2849,6 +2889,67 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-09"
+      }
+    ],
+    [
+      "Brush21",
+      "https://www.brush21.co.kr/en/",
+      "Antistatické kartáče",
+      {
+        "country": "Jižní Korea",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.brush21.co.kr/en/sub/sub02_02.php",
+        "product": "B21-AH / B21-APR2",
+        "description": "Zakázkové vodivé kartáče, Thunderon a uhlíková vlákna; vlastní vývojové oddělení dle firemní historie.",
+        "productUrl": "https://www.brush21.co.kr/en/sub/sub01_01.php?cat_no=9&idx=59&mode=view&offset=&sk=",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "Huzhou Golden Industrial Brush",
+      "https://www.goldenbrush.cn/",
+      "Abrazivní průmyslové kartáče",
+      {
+        "country": "Čína",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.goldenbrush.cn/",
+        "product": "Diamantové čelní kartáče",
+        "description": "Vlastní výrobní program průmyslových kartáčů; katalog CIBRUSH 2018 a seznam 2023. Vhodnost pro podlahy neověřena.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "JUSOU Nylon Technology",
+      "http://www.cnjiashuo.com",
+      "Funkční a abrazivní vlákna",
+      {
+        "country": "Čína",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://hjtexpo-storage.www.comocloud.net/cibrush_com/2025/12/10/20251210153419ab1da3e.pdf#page=115",
+        "product": "PA / PBT / PET / PEEK",
+        "description": "Firemní profil v katalogu CIBRUSH 2025: abrazivní, antistatická a další funkční vlákna. Aktuální dostupnost vlastního webu neověřena.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
       }
     ]
   ]
