@@ -692,6 +692,69 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-13"
       }
+    ],
+    [
+      "Bettari Detergenti",
+      "https://bettaridetergenti.it/en/",
+      "Profesionální čisticí chemie",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://bettaridetergenti.it/en/company-en/",
+        "product": "Poket",
+        "description": "Výroba profesionálních detergentů a dezinfekčních přípravků.",
+        "exhibition": "Interclean 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "Kleen Purgatis",
+      "https://www.kleenpurgatis.de/en/",
+      "Profesionální čisticí chemie",
+      {
+        "country": "Německo",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://www.kleenpurgatis.de/en/company/about-us/the-company/",
+        "product": "KLEEN FOOTPRINT",
+        "description": "Výrobní program profesionální chemie, hygieny a péče o povrchy.",
+        "exhibition": "Interclean 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "Midlab",
+      "https://midlab.com/",
+      "Profesionální čisticí chemie",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "source": "https://midlab.com/industries/other/",
+        "product": "Maxim / CMS",
+        "description": "Vlastní vývoj formulací a profesionální čisticí chemie, systémy dávkování.",
+        "exhibition": "ISSA North America 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
     ]
   ],
   "11": [
