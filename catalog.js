@@ -934,6 +934,54 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-14"
       }
+    ],
+    [
+      "IDEC Corporation",
+      "https://www.idec.com/",
+      "Mikro- a nanobubliny",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "GaLF FZ1N-05S",
+        "description": "8 l/min ±10 %, 0,6–1 kVA, 300×360×543 mm, 29 kg, AC100V. Koncentrace po 10 recirkulacích v destilované vodě; model není RoHS kompatibilní. OEM neověřeno.",
+        "source": "https://jp.idec.com/medias/F1124-1-GaLF-FZ1N-05S.pdf?context=bWFzdGVyfFVsdHJhRmluZUJ1YmJsZXwyMzM5NDJ8YXBwbGljYXRpb24vcGRmfGhkNy9oZjIvOTM1NDgwNjYyNDI4Ni9GMTEyNC0xLUdhTEYtRloxTi0wNVMucGRmfDhlZThlNDYxNTI5NjlmNDhhZDViZjY4OWY4NjBmMzNjNGNiZGFmNzRiZjY2NTBkZDkyZTc2NjJmZmJhOWQ1ZmM",
+        "secondary": [
+          18,
+          25
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "GEON Intertec",
+      "https://geontw.com/",
+      "Mikro- a nanobubliny",
+      {
+        "country": "Tchaj-wan",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "GV206-P / GV408-P",
+        "description": "Vlastní vývoj, zakázková integrace dle FAQ. Parametry menších modelů neověřeny; OEM smlouva nepotvrzena.",
+        "source": "https://geontw.com/faqs",
+        "secondary": [
+          18,
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
     ]
   ],
   "12": [
@@ -2540,6 +2588,30 @@ const data={
         "source": "https://www.smartsensorkorea.or.kr/eng/search/exhibitors_view.php?num=3802",
         "product": "Atmosférická / vzdálená plazma",
         "description": "Firemní profil vystavovatele: atmosférická, vzdálená a vakuová plazma pro povrchové úpravy. Vlastní web přímo neověřen; úklid budov neověřen.",
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "KAIJO Corporation",
+      "https://www.kaijo.co.jp/",
+      "Ultrazvukové čištění",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "MEGATUBE",
+        "description": "430/950 kHz, měniče 20–50 W, průtok 1–3,5 l/min dle modelu; generátor 500 VA, 218×258×138 mm. Zakázkové měniče v programu; využití v úklidu budov neověřeno.",
+        "source": "https://www.kaijo.co.jp/en/sansen/product/megatube_e.html",
+        "secondary": [
+          11,
+          27
+        ],
         "tags": [
           "TRANSFER"
         ],
