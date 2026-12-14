@@ -886,6 +886,54 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-13"
       }
+    ],
+    [
+      "Micro Engineering",
+      "https://www.micro-eng.co.jp/english/product/environment/ufb.html",
+      "Mikro- a nanobubliny",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "New UFB Generator",
+        "description": "Výrobce uvádí 800 milionů bublin/ml, průměr 100 nm; použití s vlastním čisticím zařízením bez chemie.",
+        "source": "https://www.micro-eng.co.jp/english/product/environment/ufb.html",
+        "secondary": [
+          18,
+          25
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "SIO Co., Ltd.",
+      "https://sio-miu.co.jp/en/",
+      "Mikro- a nanobubliny",
+      {
+        "country": "Japonsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "SIO-V / MS / CSP-5",
+        "description": "Vlastní patentovaná technologie mikro- a ultrajemných bublin, průmyslové čištění a recirkulace.",
+        "source": "https://sio-miu.co.jp/en/",
+        "secondary": [
+          18,
+          25
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
     ]
   ],
   "12": [
