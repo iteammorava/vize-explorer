@@ -982,6 +982,102 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-14"
       }
+    ],
+    [
+      "Fawoo Nanotech",
+      "https://fawoonanotech.com/",
+      "Mikro- a nanobubliny",
+      {
+        "country": "Jižní Korea",
+        "role": "Vlastní vývoj / značka",
+        "product": "FN-XM1 / FN-XM2",
+        "description": "Modulární nanobubliny; XM2 5 l/min, 6 kg, 352×310×244 mm dle katalogu, externí membránové čerpadlo. XM1 referenční čerpadlo 350 W. DC kompatibilita neověřena; zakázková výroba nabízena.",
+        "source": "https://fawoonanotech.com/download.cm?tk=YToyOntpOjA7czoxMzoiMzAzNzcwODUwN2Y1ZiI7aToxO3M6MjI6ImYyMDI1MTIwMTg0NjcwMWU3ZWI5NWIiO30%3D#page=7",
+        "secondary": [
+          18,
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "NEWMANTECH",
+      "https://newmantech.co.kr/",
+      "Mikro- a nanobubliny",
+      {
+        "country": "Jižní Korea",
+        "role": "Vlastní vývoj / značka",
+        "product": "N2BG-001",
+        "description": "Vlastní generátory a technologická jádra; smykové síly, laboratorní model a průmyslové čištění. DC, rozměry a OEM neověřeny.",
+        "source": "https://newmantech.co.kr/",
+        "secondary": [
+          18,
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "Honour Tech",
+      "https://honourtech.net/en/honourtech.html",
+      "Mikro- a nanobubliny",
+      {
+        "country": "Jižní Korea",
+        "role": "Vlastní vývoj / značka",
+        "product": "Ultrafine bubble generator",
+        "description": "Vlastní patenty KR 10-2097337 a 10-2816842, hygiena vodních rozvodů. Firemní profil dostupný ve vyhledávacím indexu, přímé načtení selhalo. DC a OEM neověřeny.",
+        "source": "https://honourtech.net/en/honourtech.html",
+        "secondary": [
+          18,
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "CHAO-YOUNG",
+      "https://www.chao-young.com.tw/en",
+      "Mikro- a nanobubliny",
+      {
+        "country": "Tchaj-wan",
+        "role": "Vlastní vývoj / značka",
+        "product": "Ultra-fine nano bubble water device",
+        "description": "Vlastní značka dle produktového katalogu; také distributor jiných značek, ty nezahrnuty. Výrobní místo, DC a OEM neověřeny.",
+        "source": "https://www.chao-young.com.tw/en/product.php?cid=1",
+        "secondary": [
+          18,
+          27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
     ]
   ],
   "12": [
@@ -2611,6 +2707,30 @@ const data={
         "secondary": [
           11,
           27
+        ],
+        "tags": [
+          "TRANSFER"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-14"
+      }
+    ],
+    [
+      "HWANGSAN – AnyNble",
+      "https://anynble.com/en/",
+      "Plazmová aktivace vody",
+      {
+        "country": "Jižní Korea",
+        "role": "Vlastní vývoj / značka",
+        "product": "PRS750",
+        "description": "Hybridní plazmová úprava vody a nanobubliny, patent KR102522284B1. Průmyslové použití; kompaktní DC modul neověřen.",
+        "source": "https://anynble.com/en/",
+        "secondary": [
+          11,
+          18
         ],
         "tags": [
           "TRANSFER"
