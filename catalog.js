@@ -383,6 +383,27 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
       }
+    ],
+    [
+      "Bayersan",
+      "https://bayersan.com.tr/",
+      "Ruční úklidové pomůcky",
+      {
+        "country": "Turecko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Mopy, vozíky a pomůcky",
+        "description": "Vlastní výrobní program mopů, vozíků a pomůcek pro sklo.",
+        "source": "https://bayersan.com.tr/wp-content/uploads/2024/12/Bayersan_2025.pdf",
+        "exhibition": "Interclean 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-15"
+      }
     ]
   ],
   "4": [
@@ -469,6 +490,27 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-13"
+      }
+    ],
+    [
+      "Kennedy Hygiene",
+      "https://kennedy-hygiene.com/",
+      "Hygienické dávkovače",
+      {
+        "country": "Velká Británie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Pod MK4",
+        "description": "Vlastní vývoj a výroba sanitárních dávkovačů.",
+        "source": "https://kennedy-hygiene.com/about-us/",
+        "exhibition": "Interclean 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-15"
       }
     ]
   ],
@@ -754,6 +796,69 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-14"
+      }
+    ],
+    [
+      "Bionetix International",
+      "https://www.bionetix-international.com/",
+      "Biotechnologické čištění",
+      {
+        "country": "Kanada",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Biologické kultury",
+        "description": "Vlastní výroba biologických přípravků v Montrealu; čisticí a sanační aplikace.",
+        "source": "https://www.bionetix-international.com/who-we-are/",
+        "exhibition": "Interclean 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-15"
+      }
+    ],
+    [
+      "Franmar",
+      "https://franmar.com/",
+      "Specializované odstraňovače",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Odstraňovače lepidel a nátěrů",
+        "description": "Vlastní vývoj čisticích formulací na bázi sóji a dalších surovin.",
+        "source": "https://franmar.com/categories/consumer-products/product-overview",
+        "exhibition": "ISSA North America 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-15"
+      }
+    ],
+    [
+      "Misco Products",
+      "https://miscoproducts.com/wp/",
+      "Private label chemie",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Brandvantage",
+        "description": "Vlastní výroba profesionální chemie a povlaků pro privátní značky.",
+        "source": "https://miscoproducts.com/wp/private-labeling-branding/",
+        "exhibition": "ISSA North America 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-15"
       }
     ]
   ],
@@ -1261,6 +1366,27 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-13"
       }
+    ],
+    [
+      "Essential Industries",
+      "https://www.essind.com/",
+      "Ochranné povlaky podlah",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Superbase",
+        "description": "Vlastní vývoj a výroba akrylátových a uretanových polymerů.",
+        "source": "https://www.essind.com/the-superbase-concentrate-system/",
+        "exhibition": "ISSA North America 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-15"
+      }
     ]
   ],
   "15": [
@@ -1473,6 +1599,27 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-13"
+      }
+    ],
+    [
+      "Fibematics",
+      "https://fibematicsinc.com/",
+      "Netkané textilie",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "EZ-Tough / EZ-Fresh / EZ-Care",
+        "description": "Vlastní zpracování netkaných textilií na utěrky, zakázkové formáty.",
+        "source": "https://fibematicsinc.com/",
+        "exhibition": "ISSA North America 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-15"
       }
     ]
   ],
@@ -3190,6 +3337,48 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-14"
+      }
+    ],
+    [
+      "Bertolini Idromeccanica",
+      "https://bertolinipumps.com/en/",
+      "Čerpadla",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Průmyslová pístová čerpadla",
+        "description": "Patentované pístové čerpadlové systémy a zakázkové konfigurace.",
+        "source": "https://bertolinipumps.com/en/pumps-for-industry/",
+        "exhibition": "Interclean 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-15"
+      }
+    ],
+    [
+      "DALA Technology",
+      "https://dalacontroller.com/",
+      "Řídicí jednotky motorů",
+      {
+        "country": "Čína",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "AC / PMSM / DC regulátory",
+        "description": "Vlastní vývoj motorových pohonů; regulátory pro podlahové mycí stroje.",
+        "source": "https://www.dalacontrollers.com/",
+        "exhibition": "Interclean 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-15"
       }
     ]
   ]
