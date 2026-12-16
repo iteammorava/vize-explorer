@@ -217,6 +217,69 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-13"
       }
+    ],
+    [
+      "TVX Cleaning Equipment",
+      "https://www.tvxcleaning.com/",
+      "Mycí stroje",
+      {
+        "country": "Čína",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Gemini35 / podlahové mycí stroje",
+        "description": "Vlastní výrobní závod v Nanjingu, vývoj mycích strojů a robotiky, OEM/ODM.",
+        "source": "https://www.tvxcleaning.com/about-us_d1",
+        "secondary": [],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-16"
+      }
+    ],
+    [
+      "Ketek",
+      "https://www.ketek.it/",
+      "Průmyslové vysavače",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "VIGOR",
+        "description": "Vlastní vývoj a výrobní linky vysavačů, extraktorů a parních generátorů v Manerbiu.",
+        "source": "https://www.ketek.it/wp-content/uploads/2026/02/CATALOGO-VIGOR.pdf",
+        "secondary": [],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-16"
+      }
+    ],
+    [
+      "ORBOT",
+      "https://orbotusa.com/",
+      "Orbitální čištění",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "LiO / Micro / SQuared",
+        "description": "Vlastní vývoj a výroba nízkovlhkostních orbitálních strojů, dvojitý pohyb.",
+        "source": "https://orbotusa.com/about/",
+        "secondary": [],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-16"
+      }
     ]
   ],
   "2": [
@@ -1639,6 +1702,27 @@ const data={
     [
       "Birchmeier",
       "https://www.birchmeier.com/en/content/home.php"
+    ],
+    [
+      "Tolco Corporation",
+      "https://tolcocorp.com/",
+      "Rozprašovače a dávkování",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Model 320 / 560",
+        "description": "Vlastní vývoj rozprašovačů a čerpadel, OEM nabídka; místo výroby neověřeno.",
+        "source": "https://tolcocorp.com/wp-content/uploads/2022/09/Tolco-OEM-flyer.pdf",
+        "secondary": [],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-16"
+      }
     ]
   ],
   "18": [
@@ -2711,6 +2795,27 @@ const data={
           "Potenciální partner"
         ]
       }
+    ],
+    [
+      "Arealize",
+      "https://arealize.ai/",
+      "Digitalizace prostor",
+      {
+        "country": "Norsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Floor Plan Intelligence",
+        "description": "AI převod půdorysů PDF/DWG na editovatelná data místností, ploch a vybavení.",
+        "source": "https://arealize.ai/",
+        "secondary": [],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-16"
+      }
     ]
   ],
   "25": [
@@ -3379,6 +3484,48 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-15"
+      }
+    ],
+    [
+      "Interpump Group",
+      "https://www.interpump.it/en/",
+      "Čerpadla",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Vysokotlaká pístová čerpadla",
+        "description": "Vlastní výroba a výzkum, keramické písty, čerpadla až 500 bar.",
+        "source": "https://www.interpump.it/en/about-us/",
+        "secondary": [],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Habra (deklarované zastoupení)",
+        "sk": "Habra (deklarované zastoupení)",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-16"
+      }
+    ],
+    [
+      "Midwest Rubber",
+      "https://www.midwestrubber.com/",
+      "Stěrky",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Airoflex / PRIMOthane",
+        "description": "Vlastní vývoj a testování stěrek, patentovaná geometrie Airoflex, zakázkové komponenty OEM.",
+        "source": "https://www.midwestrubber.com/squeegees/",
+        "secondary": [],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-16"
       }
     ]
   ]
