@@ -467,6 +467,30 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-15"
       }
+    ],
+    [
+      "Daego",
+      "https://www.daego.com/",
+      "Mikrovlákna",
+      {
+        "country": "Jižní Korea",
+        "role": "Vlastní vývoj / výrobní program",
+        "product": "Rollster / SF MOP",
+        "description": "Vlastní výroba a výzkum mikrovláken, ultrazvukem řezané utěrky a mopy s bariérovou vrstvou.",
+        "source": "https://www.daego.com/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "secondary": [
+          16
+        ],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-18"
+      }
     ]
   ],
   "4": [
@@ -493,6 +517,30 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
+      }
+    ],
+    [
+      "Ionic Systems",
+      "https://www.ionicsystems.com/",
+      "Čištění skla a fasád",
+      {
+        "country": "Velká Británie",
+        "role": "Vlastní vývoj / výrobní program",
+        "product": "Reach & Wash / V4 Thermopure",
+        "description": "Vlastní britský vývoj a výroba systémů čisté vody a teleskopických tyčí.",
+        "source": "https://www.ionicsystems.com/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "secondary": [
+          18
+        ],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-18"
       }
     ]
   ],
@@ -1536,6 +1584,30 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-08"
       }
+    ],
+    [
+      "Bica",
+      "https://bicasolutions.uk/",
+      "Modulární třídění odpadu",
+      {
+        "country": "Dánsko",
+        "role": "Vlastní vývoj / výrobní program",
+        "product": "Bica Click-on / Watch N’ Collect",
+        "description": "Vlastní konstrukce a výroba modulárních nádob, volitelný monitoring naplnění.",
+        "source": "https://bicasolutions.uk/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "secondary": [
+          20
+        ],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-18"
+      }
     ]
   ],
   "16": [
@@ -1722,6 +1794,30 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-16"
+      }
+    ],
+    [
+      "Hydro Systems – PSG",
+      "https://www.hydrosystemsco.com/",
+      "Dávkování chemie",
+      {
+        "country": "USA",
+        "role": "Vlastní vývoj / výrobní program",
+        "product": "EvoClean 3.0 / AccuMini",
+        "description": "Venturiho dávkování, peristaltická čerpadla a digitální řízení; vlastní výrobní program.",
+        "source": "https://www.hydrosystemsco.com/",
+        "exhibition": "ISSA North America 2026",
+        "secondary": [
+          27
+        ],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-18"
       }
     ]
   ],
@@ -2815,6 +2911,28 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-16"
+      }
+    ],
+    [
+      "Klien IT",
+      "https://klien-it-systems.com/en/about/",
+      "ERP pro úklidové firmy",
+      {
+        "country": "Nizozemsko",
+        "role": "Vlastní vývoj / výrobní program",
+        "product": "Klien IT",
+        "description": "Interně vyvíjený ERP od roku 2020, mobilní aplikace a digitální správa klíčů.",
+        "source": "https://klien-it-systems.com/en/about/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "secondary": [],
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-18"
       }
     ]
   ],
