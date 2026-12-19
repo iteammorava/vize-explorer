@@ -280,6 +280,28 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-16"
       }
+    ],
+    [
+      "Tornado Industries",
+      "https://www.tornadovac.com/",
+      "Válcové mycí stroje",
+      {
+        "country": "USA",
+        "role": "Vlastní vývoj",
+        "product": "BR 13/2",
+        "description": "Vlastní vývoj úklidové techniky; kompaktní akumulátorový válcový stroj. Značka Tacony, místo výroby neověřeno.",
+        "source": "https://www.tornadovac.com/",
+        "exhibition": "ISSA North America 2026",
+        "exhibitionSource": "https://visitor.issashow.com/event/issa-show-north-america-2026/exhibitor/RXhoaWJpdG9yXzIyMTk2NTc%3D",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-19"
+      }
     ]
   ],
   "2": [
@@ -622,6 +644,28 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-15"
+      }
+    ],
+    [
+      "Clar Systems",
+      "https://www.clarsystems.com/",
+      "Hygienické dávkovače",
+      {
+        "country": "Španělsko",
+        "role": "Vlastní vývoj / výrobce",
+        "product": "Dávkovače mýdla a papíru",
+        "description": "Vlastní výroba a tým výzkumu a vývoje.",
+        "source": "https://www.clarsystems.com/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "exhibitionSource": "https://www.intercleanshow.com/products-and-services/clar-systems-sl",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-19"
       }
     ]
   ],
@@ -2933,6 +2977,28 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-18"
+      }
+    ],
+    [
+      "Leviy",
+      "https://www.leviy.com/",
+      "Řízení úklidu",
+      {
+        "country": "Nizozemsko",
+        "role": "Vlastní vývoj",
+        "product": "Leviy SaaS",
+        "description": "Vlastní software pro plánování, kontrolu kvality, evidenci času, pracovní příkazy a senzory.",
+        "source": "https://www.leviy.com/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "exhibitionSource": "https://www.intercleanshow.com/amsterdam/exhibition-info/segments/data-and-digital/leviy-b-v",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-19"
       }
     ]
   ],
