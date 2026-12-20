@@ -513,6 +513,28 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-18"
       }
+    ],
+    [
+      "Concept Manufacturing",
+      "https://europe.conceptmanufacturing.com/en/",
+      "Mikrovlákna a OEM",
+      {
+        "country": "Francie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Mikrovláknové pady a pomůcky",
+        "description": "Vlastní textilní a nástrojářská výroba v Qingdao, vývoj ve Francii; OEM.",
+        "source": "https://europe.conceptmanufacturing.com/en/our-production-units/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "exhibitionSource": "https://www.intercleanshow.com/products-and-services/concept-manufacturing",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-20"
+      }
     ]
   ],
   "4": [
@@ -1014,6 +1036,28 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-15"
+      }
+    ],
+    [
+      "Canberra Corporation",
+      "https://canberracorp.com/",
+      "Profesionální chemie",
+      {
+        "country": "USA",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "ConnectClean / private label",
+        "description": "Vlastní vývoj formulací, osm výrobních závodů dle firmy; inteligentní dávkování ConnectClean.",
+        "source": "https://canberracorp.com/services/",
+        "exhibition": "ISSA North America 2026",
+        "exhibitionSource": "https://visitor.issashow.com/event/issa-show-north-america-2026/exhibitor/RXhoaWJpdG9yXzIyMTk3NDE%3D",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-20"
       }
     ]
   ],
@@ -3710,6 +3754,72 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-16"
+      }
+    ],
+    [
+      "A+B Bürsten-Technik",
+      "https://buersten-technik.ch/",
+      "Technické kartáče",
+      {
+        "country": "Švýcarsko",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "ECO-Pharma",
+        "description": "Vlastní vývoj a výroba ve Wattwilu, zakázkové kartáče a čištění hadic a potrubí.",
+        "source": "https://buersten-technik.ch/en/swiss-made/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "exhibitionSource": "https://www.intercleanshow.com/amsterdam/exhibition-info/segments/equipment/a-b-bursten-technik-ag",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-20"
+      }
+    ],
+    [
+      "Spival",
+      "https://www.spival.com/",
+      "Kartáče a OEM příslušenství",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Kartáče, válce, hubice",
+        "description": "Vlastní vývoj, 3D prototypování, výroba forem a vstřikování plastů; zakázkové OEM komponenty.",
+        "source": "https://www.spival.com/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "exhibitionSource": "https://www.intercleanshow.com/products-and-services/spival-s-p-a",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-20"
+      }
+    ],
+    [
+      "AL-KO VT – Nordelettronica",
+      "https://www.nordelettronica.it/",
+      "Nabíjecí elektronika",
+      {
+        "country": "Itálie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Nabíječky 100–1000 W",
+        "description": "Vlastní vývoj elektroniky; veletržní profil uvádí nabíječky pro úklidové stroje IP33–IP65. Od srpna 2026 sjednocení pod AL-KO VT.",
+        "source": "https://www.alko-tech.com/it_it/azienda/informazioni-su-alko-vt/nordelettronica",
+        "exhibition": "Interclean Amsterdam 2026",
+        "exhibitionSource": "https://www.intercleanshow.com/products-and-services/al-ko-vehicle-technology-electronics-srl-nordelettronica",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-20"
       }
     ]
   ]
