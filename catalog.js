@@ -1059,6 +1059,28 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-20"
       }
+    ],
+    [
+      "Genesis Biosciences",
+      "https://genesisbiosciences.com/",
+      "Biotechnologická chemie",
+      {
+        "country": "Velká Británie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Evogen / Evozyme",
+        "description": "Vlastní fermentace bakterií, vývoj mikrobiálních koncentrátů a enzymatických přísad.",
+        "source": "https://genesisbiosciences.com/uk/cleaning-concentrate-formulators-uk/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "exhibitionSource": "https://www.intercleanshow.com/amsterdam/exhibitor-list/genesis-biosciences",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-22"
+      }
     ]
   ],
   "11": [
@@ -2189,6 +2211,28 @@ const data={
         "verified": "2026-12-12",
         "exhibition": "Interclean Amsterdam 2026"
       }
+    ],
+    [
+      "PolarX Robotics",
+      "https://www.polarxrobotics.com/",
+      "Bezvodé čisticí roboty",
+      {
+        "country": "Austrálie",
+        "role": "Vlastní vývoj",
+        "product": "Star50 / Star60",
+        "description": "Vlastní produktová platforma bezvodého čištění a suchého leštění; místo výroby neověřeno. Zakladatel dříve založil Aoting Robotics.",
+        "source": "https://www.polarxrobotics.com/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "exhibitionSource": "https://www.intercleanshow.com/products-and-services/polarx-robotics-pty-ltd",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-22"
+      }
     ]
   ],
   "20": [
@@ -3043,6 +3087,50 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-19"
+      }
+    ],
+    [
+      "Soobr",
+      "https://www.soobr.com/",
+      "Řízení úklidu podle potřeby",
+      {
+        "country": "Švýcarsko",
+        "role": "Vlastní vývoj",
+        "product": "Soobr Cockpit / App",
+        "description": "Dynamické plánování úklidu, mobilní úkoly a kontrola kvality; integrace CAFM a senzorů.",
+        "source": "https://www.soobr.com/software",
+        "exhibition": "Interclean Amsterdam 2026",
+        "exhibitionSource": "https://www.intercleanshow.com/amsterdam/exhibition-info/segments/washroom/soobr-ag",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-22"
+      }
+    ],
+    [
+      "SiteVue AI",
+      "https://www.sitevue.ai/",
+      "AI kontrola kvality úklidu",
+      {
+        "country": "Nezjištěno",
+        "role": "Vlastní vývoj",
+        "product": "Safety Glasses / Vision AI",
+        "description": "Vlastní trénované modely pro kontrolu pracovních postupů a upozornění na vynechané úkoly; ochranu soukromí prověřit.",
+        "source": "https://www.sitevue.ai/cleaning",
+        "exhibition": "ISSA North America 2026",
+        "exhibitionSource": "https://www.issa.com/industry-news/issa-show-north-america-redefines-innovation-with-2026-award-winners-shaping-the-future-of-clean/",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-22"
       }
     ]
   ],
