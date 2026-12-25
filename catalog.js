@@ -302,6 +302,27 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-19"
       }
+    ],
+    [
+      "Terrazza MC",
+      "https://www.terrazzamc.be/",
+      "Čištění venkovních povrchů",
+      {
+        "country": "Belgie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "TMC Kit / Weedee PRO",
+        "description": "Vlastní výroba strojů a patentovaných kartáčů pro čištění povrchů a spár bez vysokého tlaku.",
+        "source": "https://www.terrazzamc.be/en-gb/blanco",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-25"
+      }
     ]
   ],
   "2": [
@@ -1404,6 +1425,27 @@ const data={
         "quality": "Primární zdroj",
         "verified": "2026-12-14"
       }
+    ],
+    [
+      "Innova NanoJet Technologies",
+      "https://www.innova-nanojet.co.uk/",
+      "Čištění vzduchu vodou",
+      {
+        "country": "Velká Británie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "AirSancta CDa Pro",
+        "description": "Vlastní vývoj technologie jemných vodních kapének pro čištění vzduchu; účinnost nezávisle neověřena.",
+        "source": "https://www.innova-nanojet.co.uk/about",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-25"
+      }
     ]
   ],
   "12": [
@@ -1607,6 +1649,27 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-15"
+      }
+    ],
+    [
+      "Complex Foam",
+      "https://www.complex-foam.com/",
+      "Melaminové pady",
+      {
+        "country": "Belgie",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Complex HD+",
+        "description": "Vlastní vývoj a výroba kompozitních PU/melaminových padů v Belgii.",
+        "source": "https://www.complex-foam.com/about-us/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-25"
       }
     ]
   ],
@@ -3908,6 +3971,48 @@ const data={
         "maturity": "Komerční",
         "quality": "Primární zdroj",
         "verified": "2026-12-20"
+      }
+    ],
+    [
+      "BRANOfilter",
+      "https://www.branofilter.de/",
+      "Filtrace vysavačů",
+      {
+        "country": "Německo",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "OEM filtrační sáčky",
+        "description": "Vlastní vývoj a výroba vícevrstvých filtračních sáčků 10–90 l, ultrazvukové svařování.",
+        "source": "https://www.branofilter.de/en/produkte/filter-bags-for-industrial-vacuum-cleaners/",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-25"
+      }
+    ],
+    [
+      "RRC Power Solutions",
+      "https://www.rrc-ps.com/",
+      "Baterie",
+      {
+        "country": "Německo",
+        "role": "Výrobce / vlastní vývoj",
+        "product": "Akumulátory a nabíječky",
+        "description": "Výrobce standardních a zákaznických akumulátorových systémů a napájecích modulů.",
+        "source": "https://www.rrc-ps.com/en/power-solutions",
+        "exhibition": "Interclean Amsterdam 2026",
+        "tags": [
+          "STANDARD"
+        ],
+        "cz": "Neprověřeno",
+        "sk": "Neprověřeno",
+        "maturity": "Komerční",
+        "quality": "Primární zdroj",
+        "verified": "2026-12-25"
       }
     ]
   ]
